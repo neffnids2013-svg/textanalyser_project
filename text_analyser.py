@@ -3,7 +3,7 @@ from textblob import  TextBlob
 
 st.title("text analyser")
 
-user_text=st.text_area("enter you name")
+user_text=st.text_area("enter your text")
 
 if st.button("analyzer sentiments"):
     blob = TextBlob(user_text)
